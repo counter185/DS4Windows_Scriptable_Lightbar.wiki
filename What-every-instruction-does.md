@@ -32,13 +32,15 @@ Increments [parameter1] by [parameter2]
 ### Example:
 `addq someaddress someoffset`
 
-# cond/cngr/cngq [parameter1] [parameter2]
+# cond/cngr/cngq [parameter1] [parameter2] [lines to skip] 
 Compares [paramter1] and [parameter2], and  
 `cond`: Executes the next instruction only if the 2 values are equal, otherwise skips to the one after it  
 `cngr`: Executes the next instruction only if [parameter1] > [parameter2], otherwise skips to the one after it  
 `cngq`: Executes the next instruction only if [parameter1] >= [parameter2], otherwise skips to the one after it  
 `cnls`: Executes the next instruction only if [parameter1] < [parameter2], otherwise skips to the one after it  
 `cnlq`: Executes the next instruction only if [parameter1] <= [parameter2], otherwise skips to the one after it  
+
+Additionally, you can control how many lines will be skipped if the condition is false, with the optional `[lines to skip]` parameter. 
 
 ### Example:
 `cond somebyte 0x00`  
