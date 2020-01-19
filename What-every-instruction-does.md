@@ -20,7 +20,7 @@ To declare a variable, use the setq/setd/setb instruction
 This assigns the value of [parameter2] to the variable [parameter1]
 ### Examples:
 `setq samplevariable 0x105ADE8`  
-`setq variable1 samplevariable` 
+`setq variable1 samplevariable`  
 `setd someoffset 0x36D3FFBF`  
 `setb somebyte mem:someoffset`  
 
